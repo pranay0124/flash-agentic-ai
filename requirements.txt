@@ -1,0 +1,136 @@
+# Core dependencies
+beautifulsoup4==4.12.3
+boto3==1.28.17
+fastapi==0.128.8
+Flask==2.2.5
+google-api-core==2.24.1
+google-auth==2.38.0
+google-cloud-bigquery==3.29.0
+google-cloud-core==2.4.1
+google-genai==1.47.0
+# 1.17.0 is the newest ADK release compatible with google-genai>=1.41.0
+# and langchain-google-vertexai on Python 3.9.
+google-adk==1.17.0
+google-cloud-aiplatform==1.130.0
+google-cloud-storage==2.19.0
+google-resumable-media==2.7.2
+googleapis-common-protos==1.67.0
+google-search-results==2.4.2
+httpx==0.28.1
+json_repair==0.25.3
+jsonschema==4.25.1
+logger==1.4
+openai==1.109.1
+openpyxl==3.1.5
+pgvector==0.3.6
+Pillow==11.3.0
+pinecone~=7.2.0
+protobuf==5.29.5
+psycopg2-binary==2.9.7
+pydantic==2.11.10
+python-dateutil==2.9.0.post0
+python-dotenv==1.1.1
+pytz==2025.1
+redis==3.5.3
+redis-py-cluster==2.1.3
+requests==2.32.4
+SQLAlchemy==2.0.0
+starlette==0.49.3
+typing_extensions>=4.14
+urllib3==1.26.20
+uvicorn==0.39.0
+exa-py==2.15.0
+parallel-web==1.1.0
+brotli
+
+# LangChain and AI dependencies
+langchain-core==0.3.84
+langchain-openai==0.3.35
+langchain-google-genai==2.1.12
+langchain-google-vertexai==2.1.2
+langchain==0.3.28
+langgraph==0.4.10
+langsmith==0.4.37
+prawcore
+# API and scraping dependencies
+dotenv~=0.9.9
+firecrawl==2.7.1
+praw==7.8.1
+serpapi~=0.1.5
+tldextract==5.3.0
+unshortenit==0.4.0
+webvtt-py==0.5.1
+yt-dlp==2025.6.30
+youtube-transcript-api
+
+# Search (Typesense)
+typesense==2.0.0
+
+# Utilities
+APScheduler==3.10.1
+babel==2.14.0
+posthog[langchain]==6.9.3
+price_parser
+pycountry==24.6.1
+pyhumps==3.8.0
+UnleashClient==6.2.0
+
+# OpenTelemetry instrumentation
+# NOTE: api, sdk, proto, and exporter versions must all match
+# Pinned to 1.37.0/0.58b0 for compatibility with google-adk which requires opentelemetry-api==1.37.0
+opentelemetry-api==1.37.0
+opentelemetry-sdk==1.37.0
+opentelemetry-exporter-otlp-proto-http==1.37.0
+opentelemetry-exporter-otlp-proto-grpc==1.37.0
+opentelemetry-exporter-otlp-proto-common==1.37.0
+opentelemetry-proto==1.37.0
+opentelemetry-instrumentation==0.58b0
+opentelemetry-semantic-conventions==0.58b0
+opentelemetry-util-http==0.58b0
+opentelemetry-distro==0.58b0
+opentelemetry-instrumentation-asyncio==0.58b0
+opentelemetry-instrumentation-dbapi==0.58b0
+opentelemetry-instrumentation-logging==0.58b0
+opentelemetry-instrumentation-sqlite3==0.58b0
+opentelemetry-instrumentation-threading==0.58b0
+opentelemetry-instrumentation-urllib==0.58b0
+opentelemetry-instrumentation-wsgi==0.58b0
+opentelemetry-instrumentation-openai-v2
+opentelemetry-instrumentation-aiohttp-client==0.58b0
+opentelemetry-instrumentation-aiohttp-server==0.58b0
+opentelemetry-instrumentation-boto3sqs==0.58b0
+opentelemetry-instrumentation-botocore==0.58b0
+opentelemetry-instrumentation-click==0.58b0
+opentelemetry-instrumentation-fastapi==0.58b0
+opentelemetry-instrumentation-flask==0.58b0
+opentelemetry-instrumentation-grpc==0.58b0
+opentelemetry-instrumentation-httpx==0.58b0
+opentelemetry-instrumentation-jinja2==0.58b0
+opentelemetry-instrumentation-psycopg2==0.58b0
+opentelemetry-instrumentation-redis==0.58b0
+opentelemetry-instrumentation-requests==0.58b0
+opentelemetry-instrumentation-sqlalchemy==0.58b0
+opentelemetry-instrumentation-starlette==0.58b0
+opentelemetry-instrumentation-tortoiseorm==0.58b0
+opentelemetry-instrumentation-urllib3==0.58b0
+opentelemetry-instrumentation-langchain==0.48.0
+opentelemetry-instrumentation-google-genai==0.7b0
+
+# Database migrations
+alembic>=1.13.1
+
+# Development and testing dependencies
+black==25.1.0
+pre-commit==4.3.0
+pytest==7.4.3
+pytest-mock==3.12.0
+pytest-asyncio==0.23.2
+pytest-cov==4.1.0
+pytest-xdist==3.4.0
+factory-boy==3.3.0
+freezegun==1.2.2
+fakeredis==1.10.2
+responses==0.23.1
+gunicorn==23.0.0
+faiss-cpu==1.13.0
+grpcio==1.78.0
